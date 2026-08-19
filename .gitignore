@@ -1,0 +1,23 @@
+# Environment variables & secrets
+.env
+!.env.example
+
+# Output directory (keep .gitkeep so folder exists in git)
+output/*
+!output/.gitkeep
+
+# Firecrawl state & cache
+.firecrawl/
+
+# Python cache & virtual environments
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Logs & temporary files
+*.log
